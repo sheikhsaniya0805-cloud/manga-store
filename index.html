@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manga Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+      url('https://images.unsplash.com/photo-1608889175123-8ee362201f81');
+      background-size: cover;
+      background-attachment: fixed;
+    }
+
+    header {
+      text-align: center;
+      padding: 25px;
+      background: rgba(0,0,0,0.7);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 34px;
+      color: #ff4d4d;
+    }
+
+    nav {
+      text-align: center;
+      padding: 12px;
+      background: rgba(0,0,0,0.85);
+    }
+
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff4d4d;
+    }
+
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 25px;
+    }
+
+    .card {
+      background: rgba(0,0,0,0.75);
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #ff4d4d;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff1a1a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 12px;
+      background: rgba(0,0,0,0.85);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Anime Manga Store</h1>
+  <p>Explore Your Favorite Manga</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Shop</a>
+  <a href="#">Contact</a>
+</nav>
+
+<section class="dashboard">
+
+  <div class="card">
+    <img src="images/naruto.jpg">
+    <div class="card-content">
+      <h3>Naruto Manga</h3>
+      <p>₹499</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/aot.jpg">
+    <div class="card-content">
+      <h3>Attack on Titan</h3>
+      <p>₹599</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/onepiece.jpg">
+    <div class="card-content">
+      <h3>One Piece</h3>
+      <p>₹550</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/demon.jpg">
+    <div class="card-content">
+      <h3>Demon Slayer</h3>
+      <p>₹520</p>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Anime Manga Store</p>
+</footer>
+
+</body>
+</html>
